@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ortho Deal Tracker</title>
+<meta name="description" content="Sports medicine and soft-tissue acquisitions, read through one company: Miach Orthopaedics.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230b6660'/><path d='M4 11V8M8 11V4M12 11V6' stroke='white' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="wrap">
+  <p class="name">Ortho Deal Tracker</p>
+  <h1>What would a buyer pay for Miach Orthopaedics?</h1>
+  <p class="lede">Miach makes the BEAR implant, which helps a torn ACL heal instead of replacing it. This tracker follows the deals that show who buys companies like it, and on what terms.</p>
+  <dl id="stats" class="stats"></dl>
+</header>
+<main class="wrap">
+  <form id="filters" class="filters" aria-label="Filter deals">
+    <label>Search <input id="q" type="search" placeholder="Company or product"></label>
+    <label>Buyer <select id="buyer"><option value="">All buyers</option></select></label>
+    <label>Body area <select id="area"><option value="">All areas</option></select></label>
+    <label>Relevance to Miach <select id="relevance"><option value="">Any</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
+    <button type="reset">Clear</button>
+  </form>
+  <section aria-labelledby="chart-h">
+    <h2 id="chart-h">Deal value, upfront and contingent</h2>
+    <p class="legend"><span><i class="key up"></i>Paid upfront</span><span><i class="key con"></i>Paid only if targets are met</span><span class="muted">US$ millions, acquisitions with disclosed prices</span></p>
+    <div id="chart"></div>
+  </section>
+  <section aria-labelledby="table-h">
+    <div class="head"><h2 id="table-h">Deals <span id="count" class="muted" aria-live="polite"></span></h2><button id="csv" type="button">Download CSV</button></div>
+    <table><thead><tr><th scope="col">Target</th><th scope="col">Buyer</th><th scope="col" class="opt">Area</th><th scope="col" class="opt">Date</th><th scope="col" class="num">Upfront</th><th scope="col" class="num opt">Contingent</th><th scope="col" class="opt">Relevance</th></tr></thead><tbody id="rows"></tbody></table>
+  </section>
+  <section class="two">
+    <div>
+      <h2>Miach today</h2>
+      <p>Miach is private, and no sale has been announced. It raised <a href="https://www.businesswire.com/news/home/20180917005200/en/">$22.5M in 2018</a>, <a href="https://www.sectoral.com/PDF/PE%20News/Miach%20News%20-%202023-01-25.pdf">$40M in 2023</a>, of which $10M was debt, and <a href="https://endeavourvision.com/miach-orthopaedics-raises-20-million-in-series-b-extension/">$20M in 2024</a>.</p>
+      <p>Smith+Nephew is an existing investor. That makes it a buyer to watch, not a confirmed bidder.</p>
+      <p>The BEAR implant had treated <a href="https://ryortho.com/2026/05/miach-orthopaedics-names-jamal-rushdy-president-ceo/">more than 9,000 patients</a> by May 2026.</p>
+    </div>
+    <div>
+      <h2>Also watching</h2>
+      <p><strong>DePuy Synthes.</strong> In September 2026, Johnson &amp; Johnson was <a href="https://www.fiercebiotech.com/medtech/jj-looking-offload-orthopedics-unit-20b-deal-apollo-bloomberg">reported to be in talks</a> to sell its orthopedics unit to Apollo for about $20B. No signed deal had been found when this page was last reviewed. A change of owner could take a potential Miach buyer out of the market, or bring in a new one.</p>
+    </div>
+  </section>
+  <section id="method">
+    <h2>How to read this</h2>
+    <p>Upfront and contingent amounts come from the sources linked under each deal. Contingent amounts are maximums, so the final price may be lower. The median covers acquisitions with a disclosed upfront price and leaves out divestitures.</p>
+    <p>Relevance to Miach is a judgment, not a reported fact. The list is selective and does not cover every deal in the market.</p>
+  </section>
+</main>
+<footer class="wrap"><p>Last reviewed <span id="reviewed"></span>. An independent student project using public information. Not affiliated with Miach Orthopaedics, and not investment advice.</p></footer>
+<div id="tip" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+{
+  "lastReviewed": "2026-12-29",
+  "deals": [
+    {
+      "id": "zurimed-2026",
+      "kind": "acquisition",
+      "target": "ZuriMED",
+      "buyer": "Stryker",
+      "area": "Shoulder",
+      "product": "FiberLocker, a rotator cuff augmentation system",
+      "announced": "2026-08-31",
+      "closed": "2026-10-26",
+      "upfrontUsdM": null,
+      "contingentUsdM": null,
+      "terms": "Financial terms were not disclosed.",
+      "rationale": "Extends Stryker's shoulder range across sports medicine and arthroplasty.",
+      "miachRelevance": "medium",
+      "relevanceNote": "Shows Stryker buying soft-tissue repair technology in 2026, but in the shoulder.",
+      "sources": [
+        {
+          "label": "Stryker announcement",
+          "url": "https://www.stryker.com/us/en/about/news/2026/stryker-signs-definitive-agreement-to-acquire-zurimed-to-enhance.html"
+        },
+        {
+          "label": "MedTech Dive on closing",
+          "url": "https://www.medtechdive.com/news/stryker-completes-zurimed-takeover/872835/"
+        }
+      ]
+    },
+    {
+      "id": "integrity-2026",
+      "kind": "acquisition",
+      "target": "Integrity Orthopaedics",
+      "buyer": "Smith+Nephew",
+      "area": "Shoulder",
+      "product": "Tendon Seam, a rotator cuff repair system",
+      "announced": "2026-01-12",
+      "closed": "2026-01-21",
+      "upfrontUsdM": 225,
+      "contingentUsdM": 225,
+      "terms": "Contingent payments depend on performance over five years.",
+      "rationale": "Adds an early-commercial repair system to an existing shoulder range.",
+      "miachRelevance": "high",
+      "relevanceNote": "An early-commercial soft-tissue company bought by a Miach investor.",
+      "sources": [
+        {
+          "label": "Smith+Nephew announcement",
+          "url": "https://www.smith-nephew.com/en/news/2026/01/12/smithnephew-strengthens-shoulder-repair-portfolio-with-acquisition"
+        }
+      ]
+    },
+    {
+      "id": "parcus-sale-2025",
+      "kind": "divestiture",
+      "target": "Parcus Medical",
+      "buyer": "Medacta",
+      "area": "Multiple",
+      "product": "Sports medicine fixation products",
+      "announced": null,
+      "closed": "2025-03-07",
+      "upfrontUsdM": 4.5,
+      "contingentUsdM": null,
+      "terms": "Medacta paid $4.5M in cash at closing. Anika had paid about $35M upfront in 2020.",
+      "rationale": "Anika exited the business five years after buying it.",
+      "miachRelevance": "low",
+      "relevanceNote": "A caution: value can fall sharply when a buyer struggles to sell a sports medicine line.",
+      "sources": [
+        {
+          "label": "Anika 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/898437/000117184325001388/f8k_031025.htm"
+        },
+        {
+          "label": "Anika on completion",
+          "url": "https://www.biospace.com/press-releases/anika-completes-divestiture-of-parcus-medical"
+        }
+      ]
+    },
+    {
+      "id": "arthrosurface-sale-2024",
+      "kind": "divestiture",
+      "target": "Arthrosurface",
+      "buyer": "Phoenix Brio",
+      "area": "Multiple",
+      "product": "Joint resurfacing implants",
+      "announced": "2024-10-31",
+      "closed": "2024-10-31",
+      "upfrontUsdM": null,
+      "contingentUsdM": null,
+      "terms": "$10M in total: a $7M ten-year, non-interest-bearing note plus an estimated $3M tied to sales. No upfront cash was reported.",
+      "rationale": "Anika sold the business to refocus.",
+      "miachRelevance": "low",
+      "relevanceNote": "A caution: Anika had paid about $60M upfront in 2020.",
+      "sources": [
+        {
+          "label": "Anika announcement",
+          "url": "https://ir.anika.com/2024-10-31-Anika-Announces-Strategic-Update-of-Business-with-Sale-of-Arthrosurface-and-Plan-to-Divest-Parcus-Medical"
+        }
+      ]
+    },
+    {
+      "id": "artelon-2024",
+      "kind": "acquisition",
+      "target": "Artelon",
+      "buyer": "Stryker",
+      "area": "Foot and ankle",
+      "product": "FlexBand, a synthetic ligament and tendon reinforcement",
+      "announced": null,
+      "closed": "2024-07-15",
+      "upfrontUsdM": null,
+      "contingentUsdM": null,
+      "terms": "Financial terms were not disclosed.",
+      "rationale": "Adds soft-tissue fixation for foot and ankle and sports medicine.",
+      "miachRelevance": "medium",
+      "relevanceNote": "Ligament technology, though it reinforces tissue and focuses on other joints.",
+      "sources": [
+        {
+          "label": "Stryker on completion",
+          "url": "https://www.stryker.com/gb/en/about/news/2024/stryker-completes-acquisition-of-artelon-inc.html"
+        }
+      ]
+    },
+    {
+      "id": "cartiheal-2023",
+      "kind": "acquisition",
+      "target": "CartiHeal",
+      "buyer": "Smith+Nephew",
+      "area": "Knee",
+      "product": "Agili-C, a knee cartilage repair implant",
+      "announced": "2023-11-22",
+      "closed": "2024-01-09",
+      "upfrontUsdM": 180,
+      "contingentUsdM": 150,
+      "terms": "The contingent payment depends on one financial milestone within ten years. An earlier purchase by Bioventus fell apart.",
+      "rationale": "Adds a differentiated knee implant to a fast-growing sports medicine unit.",
+      "miachRelevance": "high",
+      "relevanceNote": "A knee implant that helps the body heal, bought by a Miach investor.",
+      "sources": [
+        {
+          "label": "MedTech Dive",
+          "url": "https://www.medtechdive.com/news/smith-nephew-180m-cartiheal-buyout/700656/"
+        },
+        {
+          "label": "Smith+Nephew 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/845982/000165495424000391/a1379z.htm"
+        }
+      ]
+    },
+    {
+      "id": "embody-2023",
+      "kind": "acquisition",
+      "target": "Embody",
+      "buyer": "Zimmer Biomet",
+      "area": "Multiple",
+      "product": "Tapestry, a collagen-based implant for tendon healing",
+      "announced": "2023-01-05",
+      "closed": "2023-02-14",
+      "upfrontUsdM": 155,
+      "contingentUsdM": 120,
+      "terms": "Contingent payments depend on regulatory and commercial milestones over three years. The upfront amount was mostly paid in stock.",
+      "rationale": "Gives Zimmer Biomet a biologic soft-tissue healing line.",
+      "miachRelevance": "high",
+      "relevanceNote": "A biologic soft-tissue implant bought by a large orthopedic company.",
+      "sources": [
+        {
+          "label": "Zimmer Biomet announcement",
+          "url": "https://investor.zimmerbiomet.com/news-and-events/news/2023/01-05-2023-120317843"
+        },
+        {
+          "label": "Zimmer Biomet 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1136869/000095017023004264/zbh-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "biorez-2022",
+      "kind": "acquisition",
+      "target": "Biorez",
+      "buyer": "CONMED",
+      "area": "Multiple",
+      "product": "BioBrace, a scaffold for soft-tissue healing",
+      "announced": "2022-08-01",
+      "closed": "2022-08-09",
+      "upfrontUsdM": 85,
+      "contingentUsdM": 165,
+      "terms": "Contingent payments depend on product revenue over four years.",
+      "rationale": "Adds a healing scaffold that CONMED's sports medicine team can sell.",
+      "miachRelevance": "high",
+      "relevanceNote": "A sports medicine healing scaffold. Most of the price depended on growth.",
+      "sources": [
+        {
+          "label": "CONMED announcement",
+          "url": "https://www.sec.gov/Archives/edgar/data/816956/000119312522209154/d220699dex991.htm"
+        },
+        {
+          "label": "CONMED 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/816956/000081695624000003/cnmd-20231231.htm"
+        }
+      ]
+    },
+    {
+      "id": "arthrosurface-2020",
+      "kind": "acquisition",
+      "target": "Arthrosurface",
+      "buyer": "Anika Therapeutics",
+      "area": "Multiple",
+      "product": "Joint resurfacing implants",
+      "announced": "2020-01-06",
+      "closed": "2020-02-03",
+      "upfrontUsdM": 60,
+      "contingentUsdM": 40,
+      "terms": "Contingent payments depended on regulatory and commercial milestones. The upfront amount is approximate.",
+      "rationale": "Moved Anika from injections into joint preservation devices.",
+      "miachRelevance": "low",
+      "relevanceNote": "Resurfaces joints rather than repairing soft tissue.",
+      "sources": [
+        {
+          "label": "Anika 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/898437/000117184320001536/f10k_030420p.htm"
+        }
+      ]
+    },
+    {
+      "id": "parcus-2020",
+      "kind": "acquisition",
+      "target": "Parcus Medical",
+      "buyer": "Anika Therapeutics",
+      "area": "Multiple",
+      "product": "Sports medicine fixation products",
+      "announced": "2020-01-06",
+      "closed": null,
+      "upfrontUsdM": 35,
+      "contingentUsdM": 60,
+      "terms": "Contingent payments depended on commercial milestones. The upfront amount is approximate.",
+      "rationale": "Gave Anika a sports medicine product line.",
+      "miachRelevance": "medium",
+      "relevanceNote": "Sports medicine, but standard fixation products rather than a new implant.",
+      "sources": [
+        {
+          "label": "Anika on closing",
+          "url": "https://ir.anika.com/Anika-Therapeutics-Closes-Acquisition-of-Parcus-Medical"
+        }
+      ]
+    },
+    {
+      "id": "orthospace-2019",
+      "kind": "acquisition",
+      "target": "OrthoSpace",
+      "buyer": "Stryker",
+      "area": "Shoulder",
+      "product": "InSpace, a balloon spacer for rotator cuff tears",
+      "announced": "2019-03-14",
+      "closed": "2019-03-14",
+      "upfrontUsdM": 110,
+      "contingentUsdM": 110,
+      "terms": "Contingent payments depend on future milestones.",
+      "rationale": "Adds a shoulder device that was still in US clinical study.",
+      "miachRelevance": "medium",
+      "relevanceNote": "Smith & Nephew had invested in OrthoSpace, but Stryker bought it. A stake does not decide the buyer.",
+      "sources": [
+        {
+          "label": "MedTech Dive",
+          "url": "https://www.medtechdive.com/news/stryker-to-spend-up-to-220m-on-rotator-cuff-tear-tech/550493/"
+        },
+        {
+          "label": "Stryker announcement",
+          "url": "https://investors.stryker.com/press-releases/news-details/2019/Stryker-acquires-OrthoSpace-Ltd/default.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ceterix-2018",
+      "kind": "acquisition",
+      "target": "Ceterix Orthopaedics",
+      "buyer": "Smith+Nephew",
+      "area": "Knee",
+      "product": "NovoStitch Pro, a meniscus repair system",
+      "announced": "2018-12-18",
+      "closed": "2019-01-22",
+      "upfrontUsdM": 50,
+      "contingentUsdM": 55,
+      "terms": "Contingent payments depend on financial performance over five years.",
+      "rationale": "Covers complex meniscus tears that other systems served poorly.",
+      "miachRelevance": "high",
+      "relevanceNote": "A knee soft-tissue repair company bought by a Miach investor.",
+      "sources": [
+        {
+          "label": "Smith+Nephew on completion",
+          "url": "https://www.smith-nephew.com/en/news/2019/01/22/20190122-sn-completes-acquisition-of-meniscal-repair-system-developer-ceterix-orthopaedics"
+        }
+      ]
+    },
+    {
+      "id": "rotation-2017",
+      "kind": "acquisition",
+      "target": "Rotation Medical",
+      "buyer": "Smith+Nephew",
+      "area": "Shoulder",
+      "product": "A bioinductive implant for rotator cuff repair",
+      "announced": "2017-10-23",
+      "closed": "2017-12-05",
+      "upfrontUsdM": 125,
+      "contingentUsdM": 85,
+      "terms": "Contingent payments depend on financial performance over five years.",
+      "rationale": "Adds an implant that prompts new tendon-like tissue to grow.",
+      "miachRelevance": "high",
+      "relevanceNote": "A biologic healing implant bought by a Miach investor.",
+      "sources": [
+        {
+          "label": "Smith & Nephew 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/845982/000165495417011353/a4645y.htm"
+        }
+      ]
+    }
+  ]
+}
